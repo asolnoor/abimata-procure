@@ -114,6 +114,12 @@ footer{color:var(--muted);font-size:13px;padding:24px 0 40px;line-height:1.6}
     <p class="sub">Penawaran dengan total biaya terendah ditandai. Rekomendasi tetap perlu mempertimbangkan waktu kirim, syarat pembayaran, dan keandalan vendor.</p>
     <div id="list"></div>
   </section>
+
+  <section class="card section">
+    <h3>4. Laporan ringkas</h3>
+    <p class="sub">Satu tabel, langsung jadi: kebutuhan, vendor termurah, dan totalnya. Tinggal cetak atau ekspor CSV di atas, tidak perlu jungkir balik menyusun laporan.</p>
+    <div id="laporan"></div>
+  </section>
 </main>
 
 <footer class="wrap">
@@ -169,7 +175,7 @@ function render(){
   statRfq.textContent=state.rfqs.length; statQuote.textContent=state.quotes.length;
   let saving=0;
   rfqSelect.innerHTML=state.rfqs.length?state.rfqs.map(r=>`<option value="${r.id}">${esc(r.item)} (${esc(r.qty)} ${esc(r.unit)})</option>`).join(''):'<option value="">— buat permintaan dulu —</option>';
-  if(!state.rfqs.length){list.innerHTML='<div class="empty">Belum ada permintaan penawaran.<br>Buat permintaan pertama Anda di formulir di atas, atau muat contoh data untuk melihat cara perbandingannya bekerja.</div>';statSave.textContent='Rp0';return}
+  if(!state.rfqs.length){laporan.innerHTML='<div class="empty">Laporan akan muncul otomatis setelah ada permintaan dan penawaran vendor.</div>';list.innerHTML='<div class="empty">Belum ada permintaan penawaran.<br>Buat permintaan pertama Anda di formulir di atas, atau muat contoh data untuk melihat cara perbandingannya bekerja.</div>';statSave.textContent='Rp0';return}
   list.innerHTML=state.rfqs.map(r=>{
     const qs=state.quotes.filter(q=>q.rfqId===r.id).slice().sort((x,y)=>total(x,r)-total(y,r));
     if(qs.length>1)saving+=total(qs[qs.length-1],r)-total(qs[0],r);
@@ -179,6 +185,14 @@ function render(){
     ${qs.length?`<table><thead><tr><th>Vendor</th><th>Harga satuan</th><th>Biaya lain</th><th>Total</th><th>Kirim (hari)</th><th>Syarat bayar</th><th class="no-print"></th></tr></thead><tbody>${rows}</tbody></table>`:''}${rec}</article>`;
   }).join('');
   statSave.textContent=rp(saving);
+  let grand=0;
+  const lapRows=state.rfqs.map(r=>{
+    const qs=state.quotes.filter(q=>q.rfqId===r.id).slice().sort((x,y)=>total(x,r)-total(y,r));
+    if(!qs.length)return `<tr><td>${esc(r.item)}</td><td>${esc(r.qty)} ${esc(r.unit)}</td><td colspan="3">Belum ada penawaran</td></tr>`;
+    grand+=total(qs[0],r);
+    return `<tr><td>${esc(r.item)}</td><td>${esc(r.qty)} ${esc(r.unit)}</td><td>${esc(qs[0].vendor)}</td><td>${qs.length} penawaran</td><td><b>${rp(total(qs[0],r))}</b></td></tr>`;
+  }).join('');
+  laporan.innerHTML=`<table><thead><tr><th>Kebutuhan</th><th>Jumlah</th><th>Vendor termurah</th><th>Penawaran masuk</th><th>Total termurah</th></tr></thead><tbody>${lapRows}</tbody><tfoot><tr><td colspan="4"><b>Total semua kebutuhan (harga termurah)</b></td><td><b>${rp(grand)}</b></td></tr></tfoot></table>`;
 }
 render();
 </script>
