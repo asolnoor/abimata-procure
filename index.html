@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abimata Procure — Pengadaan Barang & Jasa Lebih Rapi</title>
-<meta name="description" content="Abimata Procure membantu sekolah dan instansi negeri di Indonesia membuat permintaan penawaran, membandingkan vendor, dan mengambil keputusan pengadaan dengan jelas.">
+<title>CV. Berkah Sarana Abimata — Penyedia Barang dan Jasa</title>
+<meta name="description" content="Sistem Pengadaan CV. Berkah Sarana Abimata membantu sekolah dan instansi negeri di Indonesia membuat permintaan penawaran, membandingkan vendor, dan mengambil keputusan pengadaan dengan jelas.">
 <link rel="icon" href="logo.jpg">
 <style>
 :root{--bg:#f6f7f4;--ink:#14231c;--muted:#5d6f65;--brand:#0c6b4f;--brand2:#0a4f3a;--accent:#e8b33d;--card:#fff;--line:#dde5de;--danger:#b3261e;--radius:16px}
@@ -41,7 +41,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 0 40px;line-height:1.6}
 <body>
 <header>
   <div class="wrap">
-    <div class="brand"><img class="logo" src="logo.jpg" alt="Logo CV. Berkah Sarana Abimata"><div><h1>Abimata Procure</h1><div class="tag">CV. Berkah Sarana Abimata · Penyedia Barang dan Jasa</div></div></div>
+    <div class="brand"><img class="logo" src="logo.jpg" alt="Logo CV. Berkah Sarana Abimata"><div><h1>CV. Berkah Sarana Abimata</h1><div class="tag">Penyedia Barang dan Jasa · Sistem Pengadaan</div></div></div>
     <div class="hero">
       <div><h2>Buat permintaan penawaran. Bandingkan vendor. Putuskan dengan jelas.</h2>
       <p>Dibangun dari pengalaman operasional CV. Berkah Sarana Abimata di Blora untuk sekolah dan instansi negeri yang pengadaan barangnya masih manual.</p></div>
@@ -117,7 +117,7 @@ footer{color:var(--muted);font-size:13px;padding:24px 0 40px;line-height:1.6}
 </main>
 
 <footer class="wrap">
-  Abimata Procure adalah prototipe kerja yang sedang dikembangkan oleh Fatih Nabil, Manager CV. Berkah Sarana Abimata, Kota Blora, Jawa Tengah.
+  Sistem pengadaan ini adalah prototipe kerja dari CV. Berkah Sarana Abimata yang sedang dikembangkan oleh Fatih Nabil, Manager CV. Berkah Sarana Abimata, Kota Blora, Jawa Tengah.
   Data yang Anda masukkan tersimpan hanya di browser ini (localStorage), tidak dikirim ke server.
 </footer>
 
@@ -160,7 +160,7 @@ document.getElementById('exportBtn').addEventListener('click',()=>{
   const rows=[['Permintaan','Jumlah','Satuan','Vendor','Harga satuan','Biaya lain','Total','Waktu kirim (hari)','Syarat pembayaran','Catatan']];
   state.rfqs.forEach(r=>state.quotes.filter(q=>q.rfqId===r.id).forEach(q=>rows.push([r.item,r.qty,r.unit,q.vendor,q.price,q.shipping,total(q,r),q.lead,q.terms,q.notes])));
   const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='abimata-procure-perbandingan.csv';a.click();URL.revokeObjectURL(a.href);
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='berkah-sarana-abimata-perbandingan-pengadaan.csv';a.click();URL.revokeObjectURL(a.href);
 });
 function removeRfq(rid){if(confirm('Hapus permintaan ini beserta penawarannya?')){state.rfqs=state.rfqs.filter(r=>r.id!==rid);state.quotes=state.quotes.filter(q=>q.rfqId!==rid);save()}}
 function removeQuote(qid){state.quotes=state.quotes.filter(q=>q.id!==qid);save()}
