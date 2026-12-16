@@ -3,184 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CV. Berkah Sarana Abimata — Penyedia Barang dan Jasa</title>
-<meta name="description" content="Sistem Pengadaan CV. Berkah Sarana Abimata membantu sekolah dan instansi negeri di Indonesia membuat permintaan penawaran, membandingkan vendor, dan mengambil keputusan pengadaan dengan jelas.">
+<title>CV. Berkah Sarana Abimata — Penyedia Barang dan Jasa untuk Sekolah & Instansi</title>
+<meta name="description" content="CV. Berkah Sarana Abimata melayani pengadaan barang dan jasa untuk sekolah dan instansi negeri: kebutuhan dicatat rapi, penawaran harga jelas, pengiriman dan dokumen tertib.">
 <link rel="icon" href="logo.jpg">
 <style>
-:root{--bg:#f6f7f4;--ink:#14231c;--muted:#5d6f65;--brand:#0c6b4f;--brand2:#0a4f3a;--accent:#e8b33d;--card:#fff;--line:#dde5de;--danger:#b3261e;--radius:16px}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;padding:28px 20px 22px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-.brand{display:flex;align-items:center;gap:14px}.logo{width:58px;height:58px;border-radius:14px;object-fit:cover;border:2px solid rgba(232,179,61,.75)}
-h1{margin:0;font-size:30px;letter-spacing:-.02em}.tag{opacity:.92;margin-top:4px}
-.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:22px;margin-top:24px;align-items:end}
-.hero h2{font-size:34px;line-height:1.12;margin:0 0 10px}.hero p{margin:0;opacity:.94;line-height:1.55}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px}.stat b{font-size:24px;display:block}.stat span{font-size:12px;opacity:.9}
-main{padding:24px 0 48px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 8px 28px rgba(20,35,28,.06)}
-.card h3{margin:0 0 6px;font-size:19px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 16px}
-label{display:block;font-size:13px;font-weight:650;margin:12px 0 6px}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd8ce;border-radius:11px;font:inherit;background:#fff}
-textarea{min-height:74px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-button{border:0;border-radius:11px;padding:12px 16px;font:inherit;font-weight:750;cursor:pointer}
-.primary{background:var(--brand);color:#fff;width:100%;margin-top:16px}.primary:hover{background:var(--brand2)}
-.ghost{background:#edf3ee;color:var(--brand2)}.warn{background:#fff3d6;color:#6b4e00}.danger{background:#fdecea;color:var(--danger)}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.toolbar button{flex:0 0 auto}
-.section{margin-top:18px}.rfq{border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px;background:#fbfcfb}
-.rfq-head{display:flex;justify-content:space-between;gap:14px;align-items:start}.rfq h4{margin:0;font-size:17px}.meta{color:var(--muted);font-size:13px;line-height:1.5;margin-top:4px}
-.badge{display:inline-block;background:#e5f2ea;color:var(--brand2);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:750}
-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
-.best{background:#eaf6ee}.best td:first-child{font-weight:800}.rec{margin-top:12px;background:#fff8df;border:1px solid #f0d98a;border-radius:12px;padding:12px 14px;line-height:1.5}
-.empty{color:var(--muted);border:1px dashed #c4d2c7;border-radius:14px;padding:22px;text-align:center;line-height:1.6}
-footer{color:var(--muted);font-size:13px;padding:24px 0 40px;line-height:1.6}
-.small{font-size:12px;color:var(--muted)} .actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{padding:8px 11px;font-size:13px}
-@media(max-width:820px){.hero,.grid{grid-template-columns:1fr}.row,.row3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}h1{font-size:25px}.hero h2{font-size:28px}table{display:block;overflow-x:auto;white-space:nowrap}}
-@media print{header,.toolbar,.no-print{display:none}body{background:#fff}.card{box-shadow:none}}
+:root{--navy:#0b1e3a;--navy2:#12294d;--red:#b91c1c;--gold:#d4a017;--bg:#f6f7f9;--card:#fff;--text:#1f2937;--muted:#6b7280;--line:#e5e7eb;--wa:#16a34a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:18px 20px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{width:72px;height:72px;object-fit:cover;border-radius:14px;border:2px solid rgba(212,160,23,.7)}
+.brand h1{margin:0;font-size:clamp(22px,4vw,34px);line-height:1.15}
+.tag{color:#f3d27a;font-weight:600;letter-spacing:.02em}
+nav{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-size:14px}
+nav a:hover{background:rgba(255,255,255,.12)}
+.hero{padding:44px 0 10px}
+.hero h2{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px;color:var(--navy)}
+.hero p{font-size:18px;color:#374151;max-width:760px;margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+section{padding:34px 0}
+h3{font-size:26px;color:var(--navy);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 20px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h4{margin:0 0 8px;font-size:18px;color:var(--navy)}
+.card p{margin:0;color:#4b5563}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.steps{counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.step::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}
+.step h4{margin:0 0 6px;color:var(--navy)}
+.step p{margin:0;color:#4b5563}
+.contact{background:var(--navy);color:#fff;border-radius:20px;padding:30px}
+.contact h3{color:#fff}
+.contact p{color:#dbeafe;max-width:700px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:10px}
+.operator{font-size:14px;color:var(--muted)}
+.operator a{color:var(--navy);font-weight:600}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="brand"><img class="logo" src="logo.jpg" alt="Logo CV. Berkah Sarana Abimata"><div><h1>CV. Berkah Sarana Abimata</h1><div class="tag">Penyedia Barang dan Jasa · Sistem Pengadaan</div></div></div>
-    <div class="hero">
-      <div><h2>Buat permintaan penawaran. Bandingkan vendor. Putuskan dengan jelas.</h2>
-      <p>Dibangun dari pengalaman operasional CV. Berkah Sarana Abimata di Blora untuk sekolah dan instansi negeri yang pengadaan barangnya masih manual.</p></div>
-      <div class="stats">
-        <div class="stat"><b id="statRfq">0</b><span>Permintaan penawaran</span></div>
-        <div class="stat"><b id="statQuote">0</b><span>Penawaran vendor</span></div>
-        <div class="stat"><b id="statSave">Rp0</b><span>Potensi hemat vs penawaran termahal</span></div>
+    <div class="brand">
+      <img src="logo.jpg" alt="Logo CV. Berkah Sarana Abimata">
+      <div>
+        <h1>CV. Berkah Sarana Abimata</h1>
+        <div class="tag">Penyedia Barang dan Jasa</div>
       </div>
     </div>
+    <nav>
+      <a href="#layanan">Layanan</a>
+      <a href="#kebutuhan">Kebutuhan yang Dilayani</a>
+      <a href="#cara">Cara Pemesanan</a>
+      <a href="#kontak">Hubungi Kami</a>
+    </nav>
   </div>
 </header>
-
 <main class="wrap">
-  <div class="toolbar no-print">
-    <button class="ghost" id="demoBtn" type="button">Muat contoh data</button>
-    <button class="ghost" id="exportBtn" type="button">Ekspor CSV perbandingan</button>
-    <button class="ghost" id="printBtn" type="button">Cetak ringkasan</button>
-    <button class="danger" id="clearBtn" type="button">Hapus semua data</button>
+  <div class="hero">
+    <h2>Pengadaan barang untuk sekolah dan instansi, lebih rapi dan jelas.</h2>
+    <p>Kami membantu sekolah dan instansi negeri memenuhi kebutuhan barang dan jasa: kebutuhan dicatat, penawaran harga disampaikan terbuka, barang dikirim, dan dokumen pendukungnya tertib untuk keperluan administrasi.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://wa.me/6282354322222?text=Halo%20CV.%20Berkah%20Sarana%20Abimata%2C%20kami%20ingin%20bertanya%20tentang%20pengadaan%20barang." target="_blank" rel="noopener">Chat WhatsApp</a>
+      <a class="btn btn-ghost" href="#cara">Lihat Cara Pemesanan</a>
+    </div>
   </div>
-
-  <div class="grid no-print">
-    <section class="card">
-      <h3>1. Buat permintaan penawaran (RFQ)</h3>
-      <p class="sub">Catat kebutuhan pengadaan yang akan dimintakan penawaran ke vendor.</p>
-      <form id="rfqForm">
-        <label for="item">Barang / jasa yang dibutuhkan *</label>
-        <input id="item" required placeholder="Contoh: Kertas HVS A4 80gsm">
-        <div class="row3">
-          <div><label for="qty">Jumlah *</label><input id="qty" type="number" min="1" step="any" required value="1"></div>
-          <div><label for="unit">Satuan</label><input id="unit" placeholder="rim / unit / paket"></div>
-          <div><label for="deadline">Batas penawaran</label><input id="deadline" type="date"></div>
-        </div>
-        <div class="row">
-          <div><label for="category">Kategori</label>
-            <select id="category"><option>Barang</option><option>Jasa</option><option>Barang &amp; jasa</option></select></div>
-          <div><label for="requester">Peminta / divisi</label><input id="requester" placeholder="Contoh: Admin operasional"></div>
-        </div>
-        <label for="spec">Spesifikasi / catatan kebutuhan</label>
-        <textarea id="spec" placeholder="Merek, ukuran, lokasi pengiriman, syarat pembayaran, dll."></textarea>
-        <button class="primary" type="submit">Simpan permintaan penawaran</button>
-      </form>
-    </section>
-
-    <section class="card">
-      <h3>2. Catat penawaran vendor</h3>
-      <p class="sub">Masukkan penawaran yang masuk. Total biaya dihitung otomatis termasuk ongkir.</p>
-      <form id="quoteForm">
-        <label for="rfqSelect">Untuk permintaan *</label>
-        <select id="rfqSelect" required></select>
-        <label for="vendor">Nama vendor *</label>
-        <input id="vendor" required placeholder="Contoh: Toko Sumber Makmur">
-        <div class="row3">
-          <div><label for="price">Harga per satuan (Rp) *</label><input id="price" type="number" min="0" step="any" required placeholder="52000"></div>
-          <div><label for="shipping">Ongkir / biaya lain (Rp)</label><input id="shipping" type="number" min="0" step="any" value="0"></div>
-          <div><label for="lead">Waktu kirim (hari)</label><input id="lead" type="number" min="0" step="any" placeholder="3"></div>
-        </div>
-        <div class="row">
-          <div><label for="terms">Syarat pembayaran</label><input id="terms" placeholder="Contoh: Tempo 14 hari"></div>
-          <div><label for="valid">Penawaran berlaku s.d.</label><input id="valid" type="date"></div>
-        </div>
-        <label for="notes">Catatan vendor</label>
-        <textarea id="notes" placeholder="Garansi, stok, minimum order, dll."></textarea>
-        <button class="primary" type="submit">Simpan penawaran vendor</button>
-      </form>
-    </section>
-  </div>
-
-  <section class="card section">
-    <h3>3. Perbandingan &amp; rekomendasi keputusan</h3>
-    <p class="sub">Penawaran dengan total biaya terendah ditandai. Rekomendasi tetap perlu mempertimbangkan waktu kirim, syarat pembayaran, dan keandalan vendor.</p>
-    <div id="list"></div>
+  <section id="layanan">
+    <h3>Layanan Kami</h3>
+    <p class="sub">Fokus kami adalah pengadaan barang dan jasa untuk sekolah-sekolah dan instansi negeri, dari kebutuhan rutin sampai kebutuhan program.</p>
+    <div class="grid">
+      <div class="card"><span class="badge">Sekolah</span><h4>Kebutuhan Sekolah</h4><p>Pengadaan barang untuk operasional dan pembelajaran sekolah negeri maupun swasta, disesuaikan dengan kebutuhan dan anggaran yang tersedia.</p></div>
+      <div class="card"><span class="badge">Instansi</span><h4>Kebutuhan Instansi Negeri</h4><p>Penyediaan barang dan jasa untuk kantor dan lembaga pemerintah, dengan penawaran dan dokumen yang jelas untuk proses administrasi.</p></div>
+      <div class="card"><span class="badge">Penawaran</span><h4>Penawaran Harga Terbuka</h4><p>Setiap kebutuhan kami balas dengan rincian barang, jumlah, dan harga, supaya mudah dibandingkan dan dipertanggungjawabkan.</p></div>
+    </div>
   </section>
+  <section id="kebutuhan">
+    <h3>Kebutuhan yang Bisa Dilayani</h3>
+    <p class="sub">Sampaikan saja kebutuhannya, kami bantu carikan dan tawarkan. Contoh kebutuhan yang umum dilayani:</p>
+    <div class="grid">
+      <div class="card"><h4>Perlengkapan Kantor &amp; ATK</h4><p>Alat tulis, kertas, dan perlengkapan administrasi kantor dan sekolah.</p></div>
+      <div class="card"><h4>Peralatan &amp; Perlengkapan Sekolah</h4><p>Kebutuhan ruang kelas, perpustakaan, laboratorium, dan kegiatan pembelajaran.</p></div>
+      <div class="card"><h4>Mebel &amp; Perabot</h4><p>Meja, kursi, lemari, dan perabot untuk ruang kelas maupun kantor.</p></div>
+      <div class="card"><h4>Elektronik &amp; Teknologi</h4><p>Perangkat elektronik dan teknologi penunjang pembelajaran dan perkantoran.</p></div>
+      <div class="card"><h4>Kebutuhan Program &amp; Kegiatan</h4><p>Barang pendukung program, pelatihan, dan kegiatan sekolah atau instansi.</p></div>
+      <div class="card"><h4>Barang Lain Sesuai Permintaan</h4><p>Kebutuhan khusus di luar daftar ini dapat disampaikan untuk kami carikan penawarannya.</p></div>
+    </div>
+  </section>
+  <section id="cara">
+    <h3>Cara Pemesanan</h3>
+    <p class="sub">Prosesnya sederhana dan bisa dimulai dari WhatsApp.</p>
+    <div class="grid steps">
+      <div class="step"><h4>Sampaikan Kebutuhan</h4><p>Hubungi kami lewat WhatsApp dan sampaikan barang atau jasa yang dibutuhkan beserta jumlahnya.</p></div>
+      <div class="step"><h4>Terima Penawaran</h4><p>Kami kirimkan penawaran harga beserta rincian dan perkiraan waktu pengiriman.</p></div>
+      <div class="step"><h4>Konfirmasi Pesanan</h4><p>Setelah penawaran disetujui, pesanan kami proses dan siapkan.</p></div>
+      <div class="step"><h4>Pengiriman &amp; Dokumen</h4><p>Barang dikirim ke sekolah atau instansi, dilengkapi dokumen pendukung untuk administrasi.</p></div>
+    </div>
+  </section>
+  <section id="kontak">
+    <div class="contact">
+      <h3>Hubungi Kami</h3>
+      <p>Punya kebutuhan pengadaan untuk sekolah atau instansi Anda? Chat kami di WhatsApp, sampaikan kebutuhannya, dan kami balas dengan penawaran.</p>
+      <a class="btn btn-wa" href="https://wa.me/6282354322222?text=Halo%20CV.%20Berkah%20Sarana%20Abimata%2C%20kami%20ingin%20bertanya%20tentang%20pengadaan%20barang." target="_blank" rel="noopener">WhatsApp 0823-5432-2222</a>
+      <p style="margin-top:16px">CV. Berkah Sarana Abimata · Blora, Jawa Tengah</p>
+    </div>
+  </section>
+  <p class="operator">Untuk tim internal: <a href="sistem.html">buka Sistem Pengadaan (operator)</a> untuk mencatat permintaan penawaran dan membandingkan penawaran vendor.</p>
 </main>
-
-<footer class="wrap">
-  Sistem pengadaan ini adalah prototipe kerja dari CV. Berkah Sarana Abimata yang sedang dikembangkan oleh Fatih Nabil, Manager CV. Berkah Sarana Abimata, Kota Blora, Jawa Tengah.
-  Data yang Anda masukkan tersimpan hanya di browser ini (localStorage), tidak dikirim ke server.
+<footer>
+  <div class="wrap">© CV. Berkah Sarana Abimata — Penyedia Barang dan Jasa untuk sekolah dan instansi negeri.</div>
 </footer>
-
-<script>
-const KEY='abimata-procure-v1';
-let state=load();
-function load(){try{return JSON.parse(localStorage.getItem(KEY))||{rfqs:[],quotes:[]}}catch(e){return{rfqs:[],quotes:[]}}}
-function save(){localStorage.setItem(KEY,JSON.stringify(state));render()}
-function id(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
-function rp(n){return 'Rp'+Math.round(Number(n)||0).toLocaleString('id-ID')}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function total(q,rfq){return (Number(q.price)||0)*(Number(rfq.qty)||0)+(Number(q.shipping)||0)}
-
-document.getElementById('rfqForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  state.rfqs.unshift({id:id(),item:item.value.trim(),qty:Number(qty.value),unit:unit.value.trim(),deadline:deadline.value,category:category.value,requester:requester.value.trim(),spec:spec.value.trim(),created:new Date().toISOString()});
-  e.target.reset();qty.value=1;save();
-});
-document.getElementById('quoteForm').addEventListener('submit',e=>{
-  e.preventDefault(); if(!rfqSelect.value){alert('Buat permintaan penawaran dulu.');return}
-  state.quotes.push({id:id(),rfqId:rfqSelect.value,vendor:vendor.value.trim(),price:Number(price.value),shipping:Number(shipping.value||0),lead:lead.value,terms:terms.value.trim(),valid:valid.value,notes:notes.value.trim()});
-  e.target.reset();shipping.value=0;save();
-});
-document.getElementById('demoBtn').addEventListener('click',()=>{
-  const a=id(),b=id();
-  state.rfqs.unshift(
-    {id:a,item:'Kertas HVS A4 80gsm',qty:100,unit:'rim',deadline:'',category:'Barang',requester:'Admin operasional',spec:'Pengiriman ke Blora, pembayaran tempo 14 hari.',created:new Date().toISOString()},
-    {id:b,item:'Jasa servis dan perawatan AC',qty:12,unit:'unit',deadline:'',category:'Jasa',requester:'Umum',spec:'Cuci, cek freon, dan laporan kondisi tiap unit.',created:new Date().toISOString()}
-  );
-  state.quotes.push(
-    {id:id(),rfqId:a,vendor:'Vendor Contoh A',price:54000,shipping:150000,lead:3,terms:'Tempo 14 hari',valid:'',notes:'Stok tersedia (data contoh)'},
-    {id:id(),rfqId:a,vendor:'Vendor Contoh B',price:51500,shipping:250000,lead:5,terms:'Bayar di muka',valid:'',notes:'Harga lebih rendah, kirim lebih lama (data contoh)'},
-    {id:id(),rfqId:b,vendor:'Vendor Contoh C',price:85000,shipping:0,lead:2,terms:'Setelah pekerjaan selesai',valid:'',notes:'Termasuk laporan kondisi (data contoh)'}
-  );
-  save();
-});
-document.getElementById('clearBtn').addEventListener('click',()=>{if(confirm('Hapus semua permintaan dan penawaran di browser ini?')){state={rfqs:[],quotes:[]};save()}});
-document.getElementById('printBtn').addEventListener('click',()=>window.print());
-document.getElementById('exportBtn').addEventListener('click',()=>{
-  const rows=[['Permintaan','Jumlah','Satuan','Vendor','Harga satuan','Biaya lain','Total','Waktu kirim (hari)','Syarat pembayaran','Catatan']];
-  state.rfqs.forEach(r=>state.quotes.filter(q=>q.rfqId===r.id).forEach(q=>rows.push([r.item,r.qty,r.unit,q.vendor,q.price,q.shipping,total(q,r),q.lead,q.terms,q.notes])));
-  const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='berkah-sarana-abimata-perbandingan-pengadaan.csv';a.click();URL.revokeObjectURL(a.href);
-});
-function removeRfq(rid){if(confirm('Hapus permintaan ini beserta penawarannya?')){state.rfqs=state.rfqs.filter(r=>r.id!==rid);state.quotes=state.quotes.filter(q=>q.rfqId!==rid);save()}}
-function removeQuote(qid){state.quotes=state.quotes.filter(q=>q.id!==qid);save()}
-
-function render(){
-  statRfq.textContent=state.rfqs.length; statQuote.textContent=state.quotes.length;
-  let saving=0;
-  rfqSelect.innerHTML=state.rfqs.length?state.rfqs.map(r=>`<option value="${r.id}">${esc(r.item)} (${esc(r.qty)} ${esc(r.unit)})</option>`).join(''):'<option value="">— buat permintaan dulu —</option>';
-  if(!state.rfqs.length){list.innerHTML='<div class="empty">Belum ada permintaan penawaran.<br>Buat permintaan pertama Anda di formulir di atas, atau muat contoh data untuk melihat cara perbandingannya bekerja.</div>';statSave.textContent='Rp0';return}
-  list.innerHTML=state.rfqs.map(r=>{
-    const qs=state.quotes.filter(q=>q.rfqId===r.id).slice().sort((x,y)=>total(x,r)-total(y,r));
-    if(qs.length>1)saving+=total(qs[qs.length-1],r)-total(qs[0],r);
-    const rows=qs.map((q,i)=>`<tr class="${i===0?'best':''}"><td>${esc(q.vendor)}${i===0?' <span class="badge">Total terendah</span>':''}<div class="small">${esc(q.notes)}</div></td><td>${rp(q.price)}</td><td>${rp(q.shipping)}</td><td><b>${rp(total(q,r))}</b></td><td>${esc(q.lead||'-')}</td><td>${esc(q.terms||'-')}</td><td class="no-print"><button class="danger" onclick="removeQuote('${q.id}')">Hapus</button></td></tr>`).join('');
-    const rec=qs.length?`<div class="rec"><b>Rekomendasi awal:</b> ${esc(qs[0].vendor)} dengan total ${rp(total(qs[0],r))}${qs.length>1?`, hemat ${rp(total(qs[qs.length-1],r)-total(qs[0],r))} dibanding penawaran termahal`:''}. Periksa waktu kirim (${esc(qs[0].lead||'-')} hari) dan syarat pembayaran (${esc(qs[0].terms||'-')}) sebelum memutuskan.</div>`:'<p class="sub">Belum ada penawaran vendor untuk permintaan ini.</p>';
-    return `<article class="rfq"><div class="rfq-head"><div><h4>${esc(r.item)}</h4><div class="meta">${esc(r.category)} · ${esc(r.qty)} ${esc(r.unit)}${r.requester?' · Peminta: '+esc(r.requester):''}${r.deadline?' · Batas penawaran: '+esc(r.deadline):''}${r.spec?'<br>'+esc(r.spec):''}</div></div><div class="actions no-print"><button class="danger" onclick="removeRfq('${r.id}')">Hapus permintaan</button></div></div>
-    ${qs.length?`<table><thead><tr><th>Vendor</th><th>Harga satuan</th><th>Biaya lain</th><th>Total</th><th>Kirim (hari)</th><th>Syarat bayar</th><th class="no-print"></th></tr></thead><tbody>${rows}</tbody></table>`:''}${rec}</article>`;
-  }).join('');
-  statSave.textContent=rp(saving);
-}
-render();
-</script>
 </body>
 </html>
