@@ -22,14 +22,14 @@ nav a:hover{background:rgba(255,255,255,.12)}
 .hero h2{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px;color:var(--navy)}
 .hero p{font-size:18px;color:#374151;max-width:760px;margin:0 0 22px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}
 .btn-wa{background:var(--wa);color:#fff}
 .btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
-section{padding:34px 0}
+section{padding:48px 0}
 h3{font-size:26px;color:var(--navy);margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 20px;max-width:760px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(11,30,58,.06)}
 .card h4{margin:0 0 8px;font-size:18px;color:var(--navy)}
 .card p{margin:0;color:#4b5563}
 .badge{display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
@@ -44,6 +44,21 @@ h3{font-size:26px;color:var(--navy);margin:0 0 8px}
 footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:10px}
 .operator{font-size:14px;color:var(--muted)}
 .operator a{color:var(--navy);font-weight:600}
+.hero-img{width:100%;border-radius:20px;margin-top:26px;display:block}
+.cat{padding:0;overflow:hidden}
+.cat img{width:100%;height:210px;object-fit:cover;display:block}
+.cat .body{padding:18px 20px 20px}
+.cat ul{margin:10px 0 14px;padding-left:18px;color:#4b5563}
+.ask{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700;color:var(--wa)}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--navy)}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:50;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(22,163,74,.45);min-height:52px;display:inline-flex;align-items:center}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer;min-height:28px}
+.faq p{color:#4b5563;margin:10px 0 0}
+.banner{background:#fef3c7;border:1px solid #f59e0b;border-radius:16px;padding:20px;margin-top:18px}
+.banner h4{margin:0 0 6px;color:#92400e;font-size:19px}
+.banner p{margin:0 0 12px;color:#78350f}
 </style>
 </head>
 <body>
@@ -70,8 +85,10 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <p>Kami membantu sekolah dan instansi negeri memenuhi kebutuhan barang dan jasa: kebutuhan dicatat, penawaran harga disampaikan terbuka, barang dikirim, dan dokumen pendukungnya tertib untuk keperluan administrasi.</p>
     <div class="cta">
       <a class="btn btn-wa" href="https://wa.me/6282354322222?text=Halo%20CV.%20Berkah%20Sarana%20Abimata%2C%20kami%20ingin%20bertanya%20tentang%20pengadaan%20barang." target="_blank" rel="noopener">Chat WhatsApp</a>
-      <a class="btn btn-ghost" href="#cara">Lihat Cara Pemesanan</a>
+      <a class="btn btn-ghost" href="#kebutuhan">Lihat Katalog Kebutuhan</a>
     </div>
+    <div class="trust"><span>Fokus sekolah &amp; instansi negeri</span><span>Penawaran harga terbuka</span><span>Dokumen administrasi tertib</span></div>
+    <img class="hero-img" src="img/kelas.jpg" alt="Ruang kelas sekolah yang rapi">
   </div>
   <section id="layanan">
     <h3>Layanan Kami</h3>
@@ -83,15 +100,18 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     </div>
   </section>
   <section id="kebutuhan">
-    <h3>Kebutuhan yang Bisa Dilayani</h3>
-    <p class="sub">Sampaikan saja kebutuhannya, kami bantu carikan dan tawarkan. Contoh kebutuhan yang umum dilayani:</p>
+    <h3>Katalog Kebutuhan</h3>
+    <p class="sub">Lihat-lihat dulu gambarnya. Ini contoh kebutuhan yang bisa kami layani untuk sekolah dan instansi — klik "Tanya kebutuhan ini" untuk minta penawaran lewat WhatsApp.</p>
     <div class="grid">
-      <div class="card"><h4>Perlengkapan Kantor &amp; ATK</h4><p>Alat tulis, kertas, dan perlengkapan administrasi kantor dan sekolah.</p></div>
-      <div class="card"><h4>Peralatan &amp; Perlengkapan Sekolah</h4><p>Kebutuhan ruang kelas, perpustakaan, laboratorium, dan kegiatan pembelajaran.</p></div>
-      <div class="card"><h4>Mebel &amp; Perabot</h4><p>Meja, kursi, lemari, dan perabot untuk ruang kelas maupun kantor.</p></div>
-      <div class="card"><h4>Elektronik &amp; Teknologi</h4><p>Perangkat elektronik dan teknologi penunjang pembelajaran dan perkantoran.</p></div>
-      <div class="card"><h4>Kebutuhan Program &amp; Kegiatan</h4><p>Barang pendukung program, pelatihan, dan kegiatan sekolah atau instansi.</p></div>
-      <div class="card"><h4>Barang Lain Sesuai Permintaan</h4><p>Kebutuhan khusus di luar daftar ini dapat disampaikan untuk kami carikan penawarannya.</p></div>
+      <div class="card cat"><img src="img/atk.jpg" alt="Perlengkapan kantor dan ATK"><div class="body"><h4>Perlengkapan Kantor &amp; ATK</h4><ul><li>Kertas, buku, dan alat tulis</li><li>Map, amplop, dan perlengkapan arsip</li><li>Kebutuhan administrasi kantor &amp; sekolah</li></ul><a class="ask" href="https://wa.me/6282354322222?text=Halo%2C%20kami%20butuh%20penawaran%20perlengkapan%20kantor%20%2F%20ATK." target="_blank" rel="noopener">Tanya kebutuhan ini →</a></div></div>
+      <div class="card cat"><img src="img/kelas.jpg" alt="Mebel dan perlengkapan ruang kelas"><div class="body"><h4>Mebel &amp; Perlengkapan Kelas</h4><ul><li>Meja dan kursi siswa/guru</li><li>Lemari, rak buku, dan papan tulis</li><li>Perabot ruang kelas dan kantor</li></ul><a class="ask" href="https://wa.me/6282354322222?text=Halo%2C%20kami%20butuh%20penawaran%20mebel%20%2F%20perlengkapan%20kelas." target="_blank" rel="noopener">Tanya kebutuhan ini →</a></div></div>
+      <div class="card cat"><img src="img/elektronik.jpg" alt="Elektronik dan teknologi"><div class="body"><h4>Elektronik &amp; Teknologi</h4><ul><li>Laptop, komputer, dan printer</li><li>Proyektor dan perangkat presentasi</li><li>Perangkat penunjang pembelajaran</li></ul><a class="ask" href="https://wa.me/6282354322222?text=Halo%2C%20kami%20butuh%20penawaran%20elektronik%20%2F%20teknologi." target="_blank" rel="noopener">Tanya kebutuhan ini →</a></div></div>
+      <div class="card cat"><img src="img/lab.jpg" alt="Peralatan laboratorium dan pembelajaran"><div class="body"><h4>Laboratorium &amp; Pembelajaran</h4><ul><li>Alat laboratorium dan alat peraga</li><li>Perlengkapan perpustakaan</li><li>Media dan kebutuhan kegiatan belajar</li></ul><a class="ask" href="https://wa.me/6282354322222?text=Halo%2C%20kami%20butuh%20penawaran%20peralatan%20laboratorium%20%2F%20pembelajaran." target="_blank" rel="noopener">Tanya kebutuhan ini →</a></div></div>
+    </div>
+    <div class="banner">
+      <h4>Tidak ada di gambar? Tanya saja.</h4>
+      <p>Katalog ini hanya contoh. Kebutuhan program, kegiatan, perlengkapan kebersihan, seragam, sampai barang khusus lainnya — sampaikan saja, kami carikan dan buatkan penawarannya.</p>
+      <a class="btn btn-wa" href="https://wa.me/6282354322222?text=Halo%20CV.%20Berkah%20Sarana%20Abimata%2C%20kebutuhan%20kami%20tidak%20ada%20di%20katalog.%20Kami%20butuh%3A%20" target="_blank" rel="noopener">Tanya Barang Lain via WhatsApp</a>
     </div>
   </section>
   <section id="cara">
@@ -103,6 +123,14 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
       <div class="step"><h4>Konfirmasi Pesanan</h4><p>Setelah penawaran disetujui, pesanan kami proses dan siapkan.</p></div>
       <div class="step"><h4>Pengiriman &amp; Dokumen</h4><p>Barang dikirim ke sekolah atau instansi, dilengkapi dokumen pendukung untuk administrasi.</p></div>
     </div>
+  </section>
+  <section class="faq" id="faq">
+    <h3>Sering Ditanyakan</h3>
+    <p class="sub">Hal-hal yang biasanya ditanyakan sekolah dan instansi sebelum memesan.</p>
+    <details><summary>Barang yang kami butuhkan tidak ada di katalog, bagaimana?</summary><p>Tanya saja lewat WhatsApp. Katalog di halaman ini hanya contoh — sampaikan kebutuhannya, kami carikan dan buatkan penawarannya.</p></details>
+    <details><summary>Bagaimana cara minta penawaran harga?</summary><p>Chat WhatsApp kami, sampaikan nama barang dan jumlahnya. Kami balas dengan rincian penawaran dan perkiraan waktu pengiriman.</p></details>
+    <details><summary>Apakah ada dokumen untuk keperluan administrasi?</summary><p>Ada. Pengiriman dilengkapi dokumen pendukung supaya mudah diproses untuk administrasi sekolah atau instansi.</p></details>
+    <details><summary>Siapa saja yang bisa memesan?</summary><p>Fokus kami sekolah negeri dan swasta serta instansi negeri. Kebutuhan lain silakan ditanyakan dulu lewat WhatsApp.</p></details>
   </section>
   <section id="kontak">
     <div class="contact">
@@ -117,5 +145,6 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 <footer>
   <div class="wrap">© CV. Berkah Sarana Abimata — Penyedia Barang dan Jasa untuk sekolah dan instansi negeri.</div>
 </footer>
+<a class="float-wa" href="https://wa.me/6282354322222?text=Halo%20CV.%20Berkah%20Sarana%20Abimata%2C%20kami%20ingin%20bertanya%20tentang%20pengadaan%20barang." target="_blank" rel="noopener">Chat WhatsApp</a>
 </body>
 </html>
